@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Цветочный магазин "Ромашка"</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="sidebar">
+    <h2>Меню</h2>
+    <ul>
+      <li><a href="#">Главная</a></li>
+      <li><a href="#">Каталог</a></li>
+      <li><a href="#">Доставка</a></li>
+      <li><a href="#">Контакты</a></li>
+      <li><a href="#">О нас</a></li>
+    </ul>
+  </div>
+
+  <div class="main">
+    <header>
+      <img src="7.png" alt="Логотип" class="logo">
+      <div>
+        <h1>Цветочный магазин "Ромашка"</h1>
+        <p>Цветы и хорошее настроение каждый день</p>
+      </div>
+    </header>
+
+    <!-- 🎞️ СЛАЙДЕР -->
+    <section class="intro">
+      <div class="slides">
+        <img src="8.jpg" alt="Цветы 1">
+        <img src="9.jpg" alt="Цветы 2">
+        <img src="14.jpg" alt="Цветы 3">
+        <img src="15.jpg" alt="Цветы 4">
+    
+    </div>
+  </section>
+
+    <div class="slider-controls">
+      <button onclick="startSlider()">▶ Запустить слайдер</button>
+    </div>
+
+    <!-- 🌸 КАТАЛОГ -->
+    <section class="catalog-section">
+      <h2>Наши букеты</h2>
+      <p class="joke">“Цветы не решают проблемы, но они хотя бы красивые.”</p>
+
+      <div class="catalog">
+        <div class="flower"><img src="1.jpg" alt="Букет 1"><h3>Букет №1</h3><p>от 12 000 ₸</p><button>Купить</button></div>
+        <div class="flower"><img src="2.jpg" alt="Букет 2"><h3>Букет №2</h3><p>от 14 000 ₸</p><button>Купить</button></div>
+        <div class="flower"><img src="3.jpg" alt="Букет 3"><h3>Букет №3</h3><p>от 16 000 ₸</p><button>Купить</button></div>
+        <div class="flower"><img src="4.jpg" alt="Букет 4"><h3>Букет №4</h3><p>от 13 000 ₸</p><button>Купить</button></div>
+        <div class="flower"><img src="5.jpg" alt="Букет 5"><h3>Букет №5</h3><p>от 17 000 ₸</p><button>Купить</button></div>
+        <div class="flower"><img src="6.jpg" alt="Букет 6"><h3>Букет №6</h3><p>от 11 000 ₸</p><button>Купить</button></div>
+        <div class="flower"><img src="7.jpg" alt="Букет 7"><h3>Букет №7</h3><p>от 19 000 ₸</p><button>Купить</button></div>
+        <div class="flower"><img src="8.jpg" alt="Букет 8"><h3>Букет №8</h3><p>от 10 000 ₸</p><button>Купить</button></div>
+        <div class="flower"><img src="9.jpg" alt="Букет 9"><h3>Букет №9</h3><p>от 18 000 ₸</p><button>Купить</button></div>
+        <div class="flower"><img src="10.jpg" alt="Букет 10"><h3>Букет №10</h3><p>от 15 000 ₸</p><button>Купить</button></div>
+      </div>
+
+      <!-- 🎥 ВИДЕО -->
+      <div class="video-section">
+        <h2>Посмотрите, как создаются наши букеты</h2>
+        <video controls autoplay muted loop class="promo-video">
+          <source src="video.mp4" type="video/mp4">
+          Ваш браузер не поддерживает видео.
+        </video>
+      </div>
+    </section>
+  </div>
+
+  <!-- 🎬 JavaScript -->
+  <script>
+    function startSlider() {
+      const slides = document.querySelector('.slides');
+      slides.style.animation = 'slide 20s infinite';
+    }
+  </script>
+</body>
+</html>
